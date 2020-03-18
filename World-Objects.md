@@ -15,6 +15,9 @@ All fields are required unless noted.
 "group": String,
 "rarity": string,
 "stack": int
+--Inherited from [[Descriptions]]--
+"type": String,
+"flags": String[]
 ```
 
 * name: String
@@ -28,3 +31,8 @@ All fields are required unless noted.
 * stack: int
     * The maximum number of items in a stack.
     * Capped between 1 and 64.
+--Inherited from [[Description]]--
+* type: String
+    * The main description will tell you what you need to set this to.
+* flags: String[]
+    * A list of flags specified by the main description.
