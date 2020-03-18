@@ -15,7 +15,7 @@ All fields are required unless noted.
 "group": String,
 "rarity": string,
 "stack": int
---Inherited from [[Descriptions]]--
+--Inherited from Descriptions--
 "type": String,
 "flags": String[]
 ```
