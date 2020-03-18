@@ -31,6 +31,7 @@ All fields are required unless noted.
 * stack: int
     * The maximum number of items in a stack.
     * Capped between 1 and 64.
+
 --Inherited from [[Description]]--
 * type: String
     * The main description will tell you what you need to set this to.
